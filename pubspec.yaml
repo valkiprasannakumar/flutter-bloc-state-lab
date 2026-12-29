@@ -1,0 +1,25 @@
+name: flutter_bloc_state_lab
+description: Topic-wise Flutter BLoC & Cubit state management exploration lab with live BlocObserver inspector and bloc_test suite.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  bloc: ^9.0.0
+  flutter_bloc: ^9.0.0
+  bloc_concurrency: ^0.3.0
+  equatable: ^2.0.7
+  rxdart: ^0.28.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  bloc_test: ^10.0.0
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
